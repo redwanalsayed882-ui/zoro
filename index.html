@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RizeWeb | Kostenlose Analyse Call</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://fast.wistia.com/player.js" async></script>
+    <script src="https://fast.wistia.com/embed/sqvw7e2hr2.js" async type="module"></script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #000000;
+        color: #ffffff;
+      }
+
+      /* Force hide system cursor everywhere, including clickable elements */
+      *, *::before, *::after {
+        cursor: none !important;
+      }
+      
+      /* Disable custom cursor on mobile devices */
+      @media (hover: none) and (pointer: coarse) {
+        *, *::before, *::after { cursor: auto !important; }
+        .cursor-outer { display: none !important; }
+      }
+
+      .purple-gradient {
+        background: linear-gradient(135deg, #7C3AED 0%, #4C1D95 100%);
+      }
+      .purple-glow {
+        box-shadow: 0 0 20px rgba(124, 58, 237, 0.4);
+      }
+      .venn-circle {
+        mix-blend-mode: screen;
+      }
+      wistia-player[media-id='sqvw7e2hr2']:not(:defined) { 
+        background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/sqvw7e2hr2/swatch'); 
+        display: block; 
+        filter: blur(5px); 
+        padding-top:56.25%; 
+      }
+      
+      /* Smooth Entrance Keyframes */
+      @keyframes revealUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-reveal {
+        animation: revealUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .delay-200 { animation-delay: 200ms; }
+      .delay-400 { animation-delay: 400ms; }
+
+      /* Neon Dot Animation */
+      @keyframes neonCycle {
+        0%, 100% {
+          background-color: #9ca3af; /* Dark white / Gray-400 */
+          box-shadow: 0 0 0px transparent;
+        }
+        50% {
+          background-color: #a855f7; /* Purple Neon */
+          box-shadow: 0 0 10px #a855f7, 0 0 20px #a855f7;
+        }
+      }
+      .animate-neon-dot {
+        animation: neonCycle 2.5s ease-in-out infinite;
+      }
+
+      /* Base Custom Cursor positioning via JS translate3d */
+      .cursor-outer {
+        backface-visibility: hidden;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
